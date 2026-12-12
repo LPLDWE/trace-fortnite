@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "updated": "2026-12-12",
+  "docs": [
+    { "id": "hud-lesen", "file": "wissen/hud-lesen.md" },
+    { "id": "typische-fehler", "file": "wissen/typische-fehler.md" },
+    { "id": "kampf-grundlagen", "file": "wissen/kampf-grundlagen.md" },
+    { "id": "bauen-editieren", "file": "wissen/bauen-editieren.md" },
+    { "id": "rotation-sturm-endgame", "file": "wissen/rotation-sturm-endgame.md" },
+    { "id": "ranked-und-turniere", "file": "wissen/ranked-und-turniere.md" },
+    { "id": "aktuelle-season", "file": "wissen/aktuelle-season.md" }
+  ]
+}
